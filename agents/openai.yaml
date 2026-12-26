@@ -1,4 +1,4 @@
 interface:
   display_name: "技术写作 · 个人文风"
-  short_description: "用个人文风写技术笔记、书稿与工程复盘，支持腾讯技术工程风格的公众号排版"
-  default_prompt: "用 $tech-explainer 把下面的材料写成一篇技术文章，用一个具体案例逐层讲清原理，保留我平实自然的语气。"
+  short_description: "平实克制的中文技术写作与公众号排版规范，适用于技术科普、源码解读、架构分析、工程复盘与书稿章节"
+  default_prompt: "用 $tech-explainer 把下面的材料写成一篇技术文章，用一个具体案例逐层讲清原理，保持平实自然的同事交流口吻。"

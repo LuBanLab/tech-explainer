@@ -5,10 +5,10 @@
 ## 核心特点
 
 - **平实自然的同事交流文风**：从具体输入、代码或现象切入，顺着例子带出术语，保留技术分寸，避免讲义腔、自媒体聊天腔与情绪渲染（见 [`references/voice.md`](references/voice.md)）。
-- **六类技术长文推进骨架**：覆盖原理科普、架构评析、Infra 瓶颈算账、工程框架落地、排障与黑盒探测、观点复盘（见 [`references/structure.md`](references/structure.md) 与 [`references/article-types.md`](references/article-types.md)）。
-- **反 AI 味与手机端易读规范**：严控否定反衬排比、加粗密度与说教口吻，首次出现术语随文讲清，段落自然控制在 60–120 字（见 [`SKILL.md`](SKILL.md) 与 [`references/quality-check.md`](references/quality-check.md)）。
-- **去 AI 味极简工程图纸规范**：单图单主强调色 + 中性灰白，优先代码化 SVG 转高清 PNG，拒绝多色彩虹卡片与 3D 发光芯片风首图（见 [`references/illustrations.md`](references/illustrations.md)）。
-- **升级版腾讯技术工程风微信 HTML 渲染脚本**：内置 [`scripts/render_wechat.py`](scripts/render_wechat.py) 与 [`assets/wechat-template.html`](assets/wechat-template.html)，支持内联样式、Atom One Dark 代码高亮、防中文标点邻接 `**` 裸露、防微信编辑器拆行、本地图片 Base64 内嵌与一键复制正文。
+- **六类推进骨架与五类硬核算账**：覆盖原理科普（含探案诊疗闭环）、架构评析、Infra 瓶颈算账（总量/单卡、复利衰减、阿姆达尔定律、黑盒反推、系统消融）、工程落地（好/坏/灰三色数据摊牌与显式 Trade-off）、排障探测、观点复盘（反共识四重缓冲），配套 8–30 行代码黄金配比与热点五切口（见 [`references/structure.md`](references/structure.md) 与 [`references/article-types.md`](references/article-types.md)）。
+- **克制标题学、反 AI 味与手机端易读规范**：内置 6 类高打开且克制标题母版与 7 条低反感红线；严控否定反衬排比、加粗密度与说教口吻，首次出现术语随文讲清，段落自然控制在 60–120 字（见 [`SKILL.md`](SKILL.md) 与 [`references/quality-check.md`](references/quality-check.md)）。
+- **去 AI 味极简工程图纸规范**：单图单主强调色 + 中性灰白，优先代码化 SVG 转高清 PNG，拒绝多色彩虹卡片与 3D 发光芯片风首图；对比表与清单保留原生可检索表格（见 [`references/illustrations.md`](references/illustrations.md) 与 [`references/typography.md`](references/typography.md)）。
+- **柔和蓝工程风微信 HTML 渲染脚本**：内置 [`scripts/render_wechat.py`](scripts/render_wechat.py) 与 [`assets/wechat-template.html`](assets/wechat-template.html)，支持内联样式、Atom One Dark 代码高亮、防中文标点邻接 `**` 裸露、防微信编辑器拆行、本地图片 Base64 内嵌与一键复制正文。
 
 ## 安装
 
@@ -61,17 +61,17 @@ python3 scripts/render_wechat.py --all "公众号"
 
 ```text
 tech-explainer/
-├── SKILL.md                      # Skill 主入口、文风偏好与写作规范
+├── SKILL.md                      # Skill 主入口、核心写作规范与书稿统一格式
 ├── agents/
 │   └── openai.yaml               # Codex / OpenAI Agent 元信息
 ├── references/
-│   ├── voice.md                  # 个人文风基准与改写示例
-│   ├── article-types.md          # 八类技术题材展开路线
-│   ├── structure.md              # 六种技术长文推进骨架
-│   ├── examples.md               # 排版样本、八类工程表达微范式与代表作索引
+│   ├── voice.md                  # 语感基准与分寸改写示例
+│   ├── article-types.md          # 八类题材路线、热点五切口与标题规范
+│   ├── structure.md              # 六种推进引擎、五类硬核算账与代码黄金配比
+│   ├── examples.md               # 短篇正文示范与十一类工程表达微范式
 │   ├── illustrations.md          # 去 AI 味技术插图与首图规范
-│   ├── typography.md             # 升级版腾讯技术工程风公众号排版规范
-│   └── quality-check.md          # 交付前内部自检清单
+│   ├── typography.md             # 柔和蓝工程风公众号排版与导出规范
+│   └── quality-check.md          # 交付前 10 项内部自检清单
 ├── scripts/
 │   └── render_wechat.py          # Markdown -> 微信公众号预览/可复制 HTML 渲染脚本
 ├── assets/
